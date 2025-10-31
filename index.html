@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinksHub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- div per il titolo -->
+    <div id="header">
+      <h1><span id="span">Links</span>Hub</h1>
+      <div id="searchButtonContainer" onclick="searchLink()">
+        <i class="fi fi-rr-search"></i>
+      </div>
+    </div>
+    
+    <div id="createButtonContainer"  onclick="createLink()">
+      <i class="fi fi-rr-plus"></i>
+    </div>
+
+    <!-- div che fa da lista per i link(card) -->
+    <div id="list"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
